@@ -1,3 +1,3 @@
-## # Welcome to the Greencoglab wiki!
+## Welcome to the Greencoglab wiki!
 
-## # Use the drop down menu (Pages) to view more information about this research.
+## Use the drop down menu (Pages) to view more information about this research.
