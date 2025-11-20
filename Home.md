@@ -1,1 +1,2 @@
-Welcome to the 302-poster wiki!
+Welcome to the Informing Human Research Ethics: A Comparison of Experimental and 
+Real-Life Stressors wiki!
